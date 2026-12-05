@@ -4,22 +4,21 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Carbonmade
 Chatujme.cz
 Codolio
 DeviantArt
 Discord.bio
-Flipboard
 GaiaOnline
 GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
 Linktree
+Minecraft
 ObservableHQ
 Odysee
-OurDJTalk
 PCGamer
-Pychess
 Rarible
 Realmeye
 Reddit
@@ -28,7 +27,6 @@ RocketTube
 Scribd
 Shelf
 SlideShare
-Splice
 Spotify
 TryHackMe
 Velomania
