@@ -1,13 +1,15 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BoardGameGeek
+Blogger
 Championat
 Chatujme.cz
 Codecademy
 Codolio
+DMOJ
 DeviantArt
 Discord.bio
 GaiaOnline
@@ -18,6 +20,7 @@ Instapaper
 Kongregate
 Linktree
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -44,4 +47,6 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
+xHamster
