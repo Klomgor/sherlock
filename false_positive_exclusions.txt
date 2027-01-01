@@ -31,11 +31,13 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Strava
 Trakt
 TryHackMe
 Velomania
 Vero
 Wikipedia
+WordPress
 YandexMusic
 authorSTREAM
 dailykos
